@@ -4,19 +4,15 @@
 
 # TokPortal plugin for Cursor
 
-> TokPortal is the managed social infrastructure API: real TikTok, Instagram and YouTube accounts created, warmed and operated by human account managers in 16+ countries — exposed as a REST API and an MCP server. No OAuth per account, no 25-posts/day cap, no app review.
+> Schedule posts and track results on TikTok and Instagram accounts operated by human managers. [MCP manifest](https://github.com/tokportal/tokportal-mcp/blob/main/server.json).
 
 This plugin gives Cursor everything it needs to operate TokPortal:
 
-- **MCP server** (`mcp.json` / `.mcp.json`) — the remote TokPortal MCP server `https://app.tokportal.com/api/ext/mcp` (Streamable HTTP, OAuth 2.1 sign-in on first use; also accepts `Authorization: Bearer sk_...`). 91 `tokportal_*` tools: bundles, videos, uploads, warming, analytics, bans, webhooks, comments.
+- **MCP server** (`mcp.json` / `.mcp.json`) — the remote TokPortal MCP server `https://app.tokportal.com/api/ext/mcp` (Streamable HTTP, OAuth 2.1 sign-in on first use; also accepts `Authorization: Bearer sk_...`). Available `tokportal_*` tools include bundles, videos, uploads, warming, analytics, bans, webhooks, comments.
 - **Rules** (`rules/tokportal-api.mdc`) — auth, credits, bundle lifecycle, the 3-videos/day/bundle cap, the 428 confirmation policy for secret-returning tools, and "prefer read-only tools / never paste keys" guidance.
 - **Skills** (`skills/*/SKILL.md`) — five step-by-step playbooks: `tokportal-setup`, `tokportal-launch-network`, `tokportal-post-videos-at-scale`, `tokportal-warm-accounts`, `tokportal-monitor-and-bans` (same content as [tokportal/skills](https://github.com/tokportal/skills)).
 
 ## Install
-
-### From the Cursor marketplace
-
-Cursor → **Settings → Plugins** (or the Marketplace tab) → search **TokPortal** → Install. Cursor opens the TokPortal OAuth sign-in the first time a `tokportal_*` tool is used; choose **Full access** (read + write) or **Read-only** (never spends credits).
 
 ### Manual: MCP only
 
